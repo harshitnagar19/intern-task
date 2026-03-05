@@ -1,0 +1,563 @@
+// Buttons
+.logout-btn {
+  padding: 10px 30px;
+  background: #8e9f82;
+  border: none;
+}
+
+.delete-btn {
+  cursor: pointer;
+}
+.upload-btn{
+  cursor: pointer;
+}
+
+// Stock indicators
+.stock {
+  text-align: center;
+  padding: 5px 0;
+  border-radius: 20px;
+  color: white;
+  display: block;
+  width: 50px;
+  font-weight: 500;
+}
+
+.bg-blue {
+  background-color: #c45151ff;
+}
+
+.bg-red {
+  background-color: #6a966cff;
+}
+
+.stock-fade {
+  background-color: #6a966c7c;
+}
+
+// Category badges
+.category {
+  text-align: center;
+  font-size: 13px;
+  padding: 5px 0;
+  border-radius: 20px;
+  color: white;
+  display: block;
+  width: 90px;
+  font-weight: 500;
+}
+
+.category-break {
+  background-color: #f96669;
+}
+
+.category-lunch {
+  background-color: #6553b5;
+}
+
+.category-dinner {
+  background-color: #b4427f;
+}
+
+.category-fade-break {
+  background-color: #f966687c;
+}
+
+.category-fade-lunch {
+  background-color: #6553b576;
+}
+
+.category-fade-dinner {
+  background-color: #b4427f6b;
+}
+
+// Description template
+.description-body {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-word;
+  line-height: 1.5em;
+}
+
+// Layout components
+.heading-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  .meal-filter-wrapper {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+    .filter-btn {
+      min-width: 99px;
+      display: flex;
+      gap: 5px;
+      border: none;
+      padding: 6px 12px;
+      background-color: #6553b5;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: #5443a0;
+      }
+    }
+
+    .p-button:focus,
+    .p-button:focus-visible {
+      outline: none !important;
+      box-shadow: none !important;
+    }
+  }
+  .heading-left {
+    align-items: center;
+    .status-parent {
+      display: flex;
+      gap: 14px;
+
+      .status-card {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 4px 8px;
+        border-radius: 26px;
+        min-width: 140px;
+        transition: all 0.2s ease;
+        cursor: default;
+
+        .status-icon {
+          font-size: 24px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          line-height: 1;
+        }
+
+        .status-info {
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+
+          .label {
+            font-size: 10px;
+            font-family: poppins;
+            font-weight: 400;
+            margin: 0;
+            opacity: 0.8;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+          }
+
+          .count {
+            font-size: 22px;
+            font-weight: 700;
+            margin: 0;
+            line-height: 1.2;
+          }
+        }
+
+        &.active {
+          background: #6a966ca7;
+          color: #353c36;
+          border: 1px solid rgba(30, 126, 52, 0.2);
+
+          .status-icon {
+            width: 36px;
+            height: 33px;
+            color: #28a745;
+
+            img {
+              border-radius: 50%;
+              width: 100%;
+              height: 100%;
+            }
+          }
+        }
+
+        &.inactive {
+          background:#f96668ab;
+          color: #533639;
+          border: 1px solid rgba(176, 42, 55, 0.2);
+
+          .status-icon {
+            width: 36px;
+            height: 33px;
+            color: #dc3545;
+            img {
+              border-radius: 50%;
+              width: 100%;
+              height: 100%;
+            }
+          }
+        }
+      }
+    }
+    @media (max-width: 768px) {
+      .status-parent {
+        width: 100%;
+
+        .status-card {
+          flex: 1;
+          justify-content: center;
+        }
+      }
+    }
+  }
+
+  // Responsive
+}
+
+.filter-box-parent {
+  background-color: #fff;
+  min-width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  padding: 1.5rem;
+
+  .filter-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    .p-slider-range {
+      background-color: #5443a0 !important;
+    }
+
+    > div {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .filter-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 0.75rem;
+    }
+    .p-slider-handle {
+      border: 2px solid #6553b4 !important;
+      top: -156%;
+
+      &:hover{
+        background-color: #6553b5;
+      }
+    }
+    .price-slider {
+      width: 100%;
+      margin-bottom: 0.5rem;
+    }
+
+    .price-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: #555;
+      font-weight: 500;
+    }
+
+    // Button container
+    > div:last-child {
+      display: flex;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+
+    .clear-btn,
+    .apply-btn {
+      flex: 1;
+      padding: 0.6rem 1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 6px;
+
+      transition: all 0.2s ease-in-out;
+      font-size: 0.95rem;
+    }
+    .cancle-enable {
+      background-color: #f0f0f0;
+      cursor: pointer;
+      &:hover {
+        background-color: #e0e0e0;
+      }
+    }
+    .cancle-disable {
+      background-color: #e0e0e0;
+      cursor: not-allowed;
+    }
+
+    .clear-btn {
+      color: #555;
+    }
+
+    .apply-btn {
+      background-color: #6553b4;
+      color: #fff;
+    }
+    .apply-btn-disable {
+      cursor: not-allowed;
+    }
+    .apply-btn-enable {
+      cursor: pointer;
+    }
+  }
+}
+
+// PrimeReact Calendar override
+.filter-box-parent {
+  padding: 16px 35px 16px 16px;
+  .p-calendar {
+    width: 100%;
+
+    .p-inputtext {
+      width: 100%;
+      padding: 0.6rem;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      outline: none !important;
+      box-shadow: none !important;
+    }
+  }
+}
+
+.operation {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  // height: 20px;
+  // .temp-btn{
+  //   // position: absolute;
+  //   // width: 20px;
+  //   // height: 20px;
+  //   // z-index: 9;
+  // }
+
+  .action-panel {
+    left: auto !important;
+    right: 0;
+    z-index: 1 !important;
+    top: 20px !important;
+    // transform-origin: unset !important;
+  }
+  .action-panel-top {
+    left: auto !important;
+    right: 0;
+    z-index: 1 !important;
+    top: auto !important;
+    bottom: 20px;
+    // transform-origin: unset !important;
+  }
+}
+
+.products-table {
+  .p-datatable-thead tr {
+    height: 76px;
+  }
+
+  .p-datatable-wrapper {
+    max-height: calc(100svh - 187px);
+  }
+}
+.spinner-wrapper {
+  position: absolute;
+  // top: ;
+  left: calc(100vw - 50vw);
+  bottom: 28px;
+}
+.table-wrapper {
+}
+.table-container {
+  position: relative;
+}
+.table-skeleton-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  background: rgba(255, 255, 255, 0.75);
+  pointer-events: all; // block clicks
+}
+.name-col-header {
+  padding-left: 10px;
+}
+// Search wrapper
+.search-wrapper {
+  position: relative;
+  display: inline-block;
+
+  .search-icon {
+    position: absolute;
+    left: 15px;
+    top: 47%;
+    transform: translateY(-50%);
+    color: #999;
+    font-size: 16px;
+    pointer-events: none;
+  }
+
+  .cross-icon {
+    position: absolute;
+    left: 86%;
+    top: 51%;
+    transform: translateY(-50%);
+    color: #999;
+    font-size: 16px;
+    cursor: pointer;
+  }
+}
+
+.search-inp {
+  width: 13rem;
+  padding: 12px 15px 12px 35px;
+  border: 2px solid #e0e0e0;
+  border-radius: 25px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+  &::placeholder {
+    color: #999;
+    font-weight: 400;
+  }
+
+  &:hover {
+    border-color: #ccc;
+  }
+}
+
+// Sortable header
+.sortable-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+
+  .sort-icon {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    font-size: 0.9rem;
+  }
+
+  &:hover .sort-icon {
+    opacity: 1;
+  }
+
+  .pi-sort-amount-up,
+  .pi-sort-amount-down {
+    opacity: 1 !important;
+  }
+}
+
+// Row states
+.row-deleting {
+  animation: fadeOut 0.3s ease forwards;
+}
+
+.row-inactive {
+  background-color: #f8f8fa;
+  color: #4b5563a7;
+}
+
+// PrimeReact InputSwitch override
+.p-inputswitch.p-highlight .p-inputswitch-slider {
+  background-color: #fddc73;
+}
+
+// Table columns
+.table-name-column {
+  border-top-left-radius: 10px;
+  width: 15%;
+  height: 76px;
+  padding-left: 10px;
+}
+
+.category-col {
+  width: 12%;
+  height: 76px;
+  padding-right: 30px;
+}
+
+.description-col {
+  width: 20%;
+  height: 76px;
+  padding-right: 30px;
+}
+
+.price-col {
+  width: 10%;
+  height: 76px;
+  padding-right: 30px;
+}
+
+.taste-type-col {
+  width: 9%;
+  height: 76px;
+}
+
+.stock-col {
+  width: 10%;
+  height: 76px;
+}
+
+.expiry-col {
+  width: 10%;
+  height: 76px;
+}
+
+.active-col {
+  width: 10%;
+  height: 76px;
+}
+
+.action-col {
+  width: 10%;
+  height: 76px;
+  padding-right: 50px;
+}
+/* Target your specific scrollable DataTable */
+
+/* tooltip styling */
+.custom-tooltip {
+  max-width: 300px;
+}
+.p-tooltip-arrow {
+  position: absolute;
+  bottom: -5px !important;
+}
+.custom-tooltip .p-tooltip-text {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  white-space: normal;
+  word-break: break-word;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+// Animations
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+}

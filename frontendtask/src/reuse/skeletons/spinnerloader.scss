@@ -1,0 +1,15 @@
+.loader-wrapper {
+  display: flex;
+  justify-content: center;
+
+  .loader {
+    width: 28px;
+    height: 28px;
+    border: 2px solid rgba(0, 0, 0, 0.657);
+    border-bottom-color: transparent;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+  }
+}

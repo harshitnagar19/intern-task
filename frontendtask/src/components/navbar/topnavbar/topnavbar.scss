@@ -1,0 +1,50 @@
+.top-nav-parent {
+  position: fixed;
+  z-index: 10;
+  width: 100%;
+
+  .top-nav-end{
+    margin-right: 28px;
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+   .hamburg-icon{
+    margin-top: 13px;
+  }
+   .p-menubar-button {
+    display: none !important;
+  }
+   .p-menubar {
+    background: #e8e7e0; // Premium slate-900 dark blue-black
+    // background: #f1ede5;
+    justify-content: space-between;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+      0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+   .inp {
+    padding: 5px 0px 5px 10px;
+    //  background: #e8e7e0;
+    background: #f3f1ed;
+  }
+   ::placeholder {
+    font-size: 14px;
+    color: #504c4c;
+    font-family: "Poppins";
+  }
+
+}
+.profile-pop-up{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+.p-overlaypanel{
+  margin-top: 3px;
+}
+.p-overlaypanel:after, .p-overlaypanel:before{
+
+  bottom: 0 !important;
+  border-width: 0px !important; 
+  margin-left: 0px !important;
+}

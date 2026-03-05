@@ -1,0 +1,22 @@
+.p-sidebar-mask{
+    top:52px !important; 
+}
+.surface-section{
+    border-right: none !important;
+}
+.p-sidebar-left  {
+    width: 17rem !important;
+}
+
+.side-nav{
+    background-color: #e8e7e0;
+    height: calc(100% - 52px);
+}
+.meal{
+    background-color: #fddc73;
+    border-radius: 10px !important;
+}
+.meal:hover{
+    background-color: #f5d362 !important;
+    transition-duration:150;
+}

@@ -1,0 +1,26 @@
+   .btn-parent {
+        display: flex;
+        justify-content: center;
+        margin-top: 37px;
+        margin-bottom: 16.2px;
+        .btn-submit {
+          font-family: "Poppins";
+          font-weight: 500;
+          font-size: 20px;
+          line-height: 19px;
+          letter-spacing: 0%;
+          color: #ffffff;
+          
+          padding: 19px 51px 19.8px 51px;
+          border-radius: 32px;
+          border: none;
+        }
+        .color-wine{
+            background: #feb142;
+            cursor:pointer;
+        }
+        .color-grey{
+            background:grey;
+            cursor: not-allowed;
+        }
+      }

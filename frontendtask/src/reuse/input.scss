@@ -1,0 +1,54 @@
+.inp-wrapper-parent {
+  :last-child {
+    padding-bottom: 0px !important  ;
+  }
+  .inp-wrapper {
+    padding-bottom: 23px;
+    width: 100%;
+    position: relative;
+    .err-parent {
+      padding-top: 5px;
+      height: 10px;
+      .err-message {
+        font-size: 12px;
+        font-weight: 300;
+        color: red;
+      }
+    }
+    .inp {
+      height: 49.5px;
+      width: 100%;
+      font-size: 17px;
+      border: 1px solid #cccccc;
+      padding: 17px 0px 16px 21px;
+      box-shadow: 0px 0px 4px 0px #8ea35b40;
+      border-radius: 4px;
+    }
+    .inp:focus {
+      outline: none;
+      font-size: 17px;
+      height: 49.5px;
+    }
+    ::placeholder {
+      font-size: 17px;
+      color: #999;
+      font-family: "Poppins";
+      font-weight: 400;
+      font-size: 17px;
+      line-height: 15px;
+      letter-spacing: 0%;
+    }
+    .user-icon {
+      position: absolute;
+      top: 16px;
+      left: 93%;
+      color: #a1a1a1;
+      cursor: pointer;
+    }
+    .key-icon {
+      position: absolute;
+      top: 16px;
+      left: 93%;
+    }
+  }
+}
